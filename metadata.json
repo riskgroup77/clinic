@@ -1,0 +1,6 @@
+{
+  "name": "MRII - Институт Инновационной Медицины",
+  "description": "Портал Института Инновационной Медицины и Клинических Исследований (ИИМКИ) — лечение, наука, образование и ИИ в медицине.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
